@@ -1,0 +1,38 @@
+h1 {
+  color: blue;
+  font-size: large;
+  text-align: center;
+  background-color: lightgreen;
+  border: 2px groove palevioletred;
+  border-radius: 30px;
+}
+
+#test {
+  color: red;
+  background-color: yellow;
+  padding: 5px;
+  border: 2px dashed green;
+  border-radius: 20px;
+  box-shadow: 5px 5px 5px gray;
+  font-family: "Bungee Spice", sans-serif;
+}
+.test1 {
+  border-radius: 30px;
+  border: 3px solid black;
+  padding: 10px;
+  background-color: lightgreen;
+  box-shadow: 5px 5px 5px 10px gray;
+  font-family: "Bungee Spice", sans-serif;
+}
+.test1:hover {
+  background-color: lightblue;
+  color: white;
+  width: 50%;
+  transform: 0.05s;
+  justify-content: center;
+}
+.test2 {
+  font-family: "Bungee Spice", sans-serif;
+  width: 50%;
+  text-align: center;
+}

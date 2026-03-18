@@ -1,0 +1,57 @@
+:root {
+  --clr-primary:rgba(18, 9, 9, 0.553);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: sans-serif;
+}
+li {
+  list-style: none;
+
+}
+a {
+  font-size: 1.6rem;
+  text-decoration: none;
+  color: var(--clr-primary);
+  
+}
+.navbar > .nav-logo {
+  width: 50px;
+}
+.nov-logo > .img {
+  width: 100%;
+}
+.toggle {
+  color: var(--clr-primary);
+  background-color: transparent;
+  font-size: 1.7rem;
+  border: none;
+}
+.navbar {
+  background-color:rgb(198, 209, 198);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+.nav-list {
+  display: flex;
+  gap: 20rem;
+  margin-right: 5rem;
+}
+.navlink {
+  display: flex;
+  gap: 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.navbar>.nav-list>.navlink>a:hover {
+  color: red;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20rem;
+}

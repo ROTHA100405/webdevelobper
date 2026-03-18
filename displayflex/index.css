@@ -1,0 +1,54 @@
+.group-card {
+  width: 1050px;
+  height: 450px;
+  background-color: rgb(194, 192, 192);
+  border: solid 1px brown;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  justify-content: center;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.group-card > .card {
+  width: 300px;
+  height: 400px;
+  box-shadow: rgb(79, 98, 79) (100, 100, 111, 0.2) 0px 7px 29px 0px;
+  background-color: rgb(240, 250, 250);
+}
+.group-card > .card > .image {
+  height: 45%;
+  width: 100%;
+  background-color: red;
+}
+.group-card > .card > .image > img {
+  width: 100%;
+  height: 100%;
+}
+.group-card > .card > .text {
+  padding: 0px 20px;
+}
+.P-btn {
+  display: flex;
+  justify-content: center;
+}
+.P-btn > button {
+  padding: 10px 35px;
+  border: none;
+  display: flex;
+  gap: 10px;
+  background-color: rgb(164, 171, 164);
+  color: blue;
+  cursor: pointer;
+  border: solid 1px blue;
+}
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: rgb(209, 223, 219);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
